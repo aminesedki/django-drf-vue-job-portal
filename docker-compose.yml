@@ -1,0 +1,44 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: ${DB_NAME:-jobportal}
+      POSTGRES_USER: ${DB_USER:-jobportal}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-jobportal}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  backend:
+    build:
+      context: ./backend
+    env_file:
+      - .env
+    depends_on:
+      - db
+    ports:
+      - "8000:8000"
+    # For production you usually remove the code bind mount.
+    # For local dev, keep it.
+    volumes:
+      - ./backend:/app
+      - media:/app/media
+      - staticfiles:/app/staticfiles
+    command: ["/app/entrypoint.sh"]
+
+  frontend:
+    build:
+      context: ./frontend
+    depends_on:
+      - backend
+    ports:
+      - "8080:80"
+    # If you want to pass API URL at runtime, you typically bake it at build-time in Vite.
+    # environment:
+    #   - VITE_API_BASE_URL=http://localhost:8000
+
+volumes:
+  postgres_data:
+  media:
+  staticfiles:

@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.env.*
+
+# Django
+db.sqlite3
+staticfiles/
+media/
+
+# Migrations cache
+**/migrations/__pycache__/
+
+# Node / frontend (if any)
+node_modules/
+
+# Git
+.git/
+.gitignore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Tests cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log

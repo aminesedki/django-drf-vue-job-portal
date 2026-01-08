@@ -1,0 +1,6 @@
+django-cors-headers
+djangorestframework
+psycopg[binary]
+drf-spectacular
+djangorestframework-simplejwt
+gunicorn

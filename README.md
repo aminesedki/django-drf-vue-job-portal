@@ -129,5 +129,30 @@ http://localhost:8000/api/docs/
 
 ---
 
+## 📷 Screenshots
+
+Click any image to open the full-size screenshot.
+
+### Admin views
+
+[![Admin - Create Job](screenshots/admin-create-job.png)](screenshots/admin-create-job.png)
+
+[![Admin - Job List](screenshots/admin-job-list.png)](screenshots/admin-job-list.png)
+
+### API docs
+
+[![API Swagger](screenshots/swagger-api.png)](screenshots/swagger-api.png)
+
+### Candidate / User views
+
+[![User - Job List](screenshots/user-job-list.png)](screenshots/user-job-list.png)
+
+[![User - Job Details](screenshots/user-job-details.png)](screenshots/user-job-details.png)
+
+[![User - Applied Jobs](screenshots/user-job-applied.png)](screenshots/user-job-applied.png)
+
+[![User - Application Details](screenshots/user-job-applied-details.png)](screenshots/user-job-applied-details.png)
+
+
 ## 📄 License
 MIT License
